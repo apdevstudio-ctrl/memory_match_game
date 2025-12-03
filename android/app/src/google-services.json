@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "840453422997",
+    "project_id": "memory-game-69246",
+    "storage_bucket": "memory-game-69246.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:840453422997:android:e8ba0f121edc38c4f6009c",
+        "android_client_info": {
+          "package_name": "com.example.memory_match_game"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtcaQ0kU1Jzp789RVzKLsdwuDrBSsuL4s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
